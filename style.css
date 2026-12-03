@@ -141,6 +141,10 @@ section {
   color: var(--color-white);
 }
 
+.section-title.text-orange {
+  color: var(--color-orange);
+}
+
 .title-underline {
   width: 80px;
   height: 3px;
@@ -913,6 +917,9 @@ section {
   grid-template-columns: 1.2fr 0.8fr;
   gap: 5rem;
   align-items: center;
+  margin-top: 6rem;
+  padding-top: 6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .about-info {
@@ -2163,9 +2170,8 @@ section {
    ========================================================================== */
 
 .team-section-wrapper {
-  margin-top: 6rem;
-  padding-top: 6rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 0;
+  padding-top: 0;
 }
 
 .team-header {
@@ -2249,7 +2255,7 @@ section {
   margin-bottom: 1.5rem;
   display: block;
   line-height: 1.4;
-  height: 2.8rem; /* Reserva espacio para 2 líneas y mantiene alineación */
+  min-height: 4.4rem; /* Reserva espacio suficiente y mantiene alineación sin superposición */
 }
 
 .member-desc {
@@ -2317,7 +2323,7 @@ section {
 }
 
 @media (max-width: 768px) {
-  .team-section-wrapper {
+  .about-grid {
     margin-top: 4rem;
     padding-top: 4rem;
   }
@@ -2333,7 +2339,7 @@ section {
   }
 
   .member-title {
-    height: auto;
+    min-height: auto;
     margin-bottom: 1rem;
   }
 

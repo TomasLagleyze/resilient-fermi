@@ -373,7 +373,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // ==========================================================================
   // ANIMACIÓN DE CONTADORES NÚMERICOS (NOSOTROS)
   // ==========================================================================
-  const metricsSection = document.getElementById("nosotros");
+  const metricsSection = document.querySelector(".about-metrics") || document.getElementById("nosotros");
   const metricsNumbers = document.querySelectorAll(".metric-number");
   let animatedMetrics = false;
 
