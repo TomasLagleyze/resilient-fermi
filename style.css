@@ -143,6 +143,7 @@ section {
 
 .section-title.text-orange {
   color: var(--color-orange);
+  font-weight: 700;
 }
 
 .title-underline {
